@@ -1,3 +1,5 @@
+# Triggers: mmh3-pr and mmh3-main in us-central1.
+
 steps:
   - name: 'golang:1.24-bookworm'
     args:
@@ -5,3 +7,8 @@ steps:
       - -c
       - |
         go test ./...
+
+timeout: 600s
+
+options:
+  logging: CLOUD_LOGGING_ONLY
